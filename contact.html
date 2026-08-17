@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Visit — Tråd</title>
+  <meta name="description" content="Visit the Tråd atelier on Vesterbrogade, or send a sweater in for mending." />
+  <link rel="canonical" href="https://temidayoxyz.github.io/trad/contact.html" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="kicker">Visit</p>
+        <h1>The kettle is always on</h1>
+        <p class="lede">The atelier above the shop is open to visitors most afternoons. Come and watch the knitting, or bring a sweater in for mending.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info rv">
+            <dl>
+              <div class="row">
+                <dt>Atelier</dt>
+                <dd>Vesterbrogade 58<br />1620 København V<br />Denmark</dd>
+              </div>
+              <div class="row">
+                <dt>Hours</dt>
+                <dd>Wed–Sat 11:00–17:00<br />Atelier open most afternoons</dd>
+              </div>
+              <div class="row">
+                <dt>Email</dt>
+                <dd><a href="mailto:hej@trad-atelier.dk">hej@trad-atelier.dk</a></dd>
+              </div>
+              <div class="row">
+                <dt>Mending</dt>
+                <dd>Free for life, on every Tråd piece<br />Bring it in, or send it by post</dd>
+              </div>
+            </dl>
+          </div>
+
+          <form class="contact-form rv" id="contactForm" aria-label="Contact form">
+            <div>
+              <label for="cf-name">Name</label>
+              <input id="cf-name" type="text" required autocomplete="name" />
+            </div>
+            <div>
+              <label for="cf-email">Email</label>
+              <input id="cf-email" type="email" required autocomplete="email" />
+            </div>
+            <div>
+              <label for="cf-type">Topic</label>
+              <select id="cf-type">
+                <option value="order">Reserve from the next run</option>
+                <option value="mend">Mending</option>
+                <option value="visit">Atelier visit</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div>
+              <label for="cf-message">Message</label>
+              <textarea id="cf-message" placeholder="What can we help with?" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-solid" style="justify-self:start">Send message</button>
+            <p class="form-note">We reply within one working day.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="siteFooter"></footer>
+  <script type="module" src="/src/pages/contact.js"></script>
+</body>
+</html>

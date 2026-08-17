@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#EFE9DE"/>
+  <rect x="0" y="0" width="1200" height="12" fill="#5A4A38"/>
+
+  <path d="M140 120 L140 510 M1060 120 L1060 510" stroke="#5A4A38" stroke-width="6"/>
+  <path d="M140 200 Q600 120, 1060 200 M140 270 Q600 190, 1060 270 M140 340 Q600 260, 1060 340 M140 410 Q600 330, 1060 410" stroke="#B0805A" stroke-width="5" fill="none"/>
+
+  <text x="600" y="250" text-anchor="middle" font-family="Georgia, serif" font-size="120" fill="#2B2419">Tråd</text>
+  <text x="600" y="320" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="22" fill="#B0805A" letter-spacing="10">KNITWEAR ATELIER — COPENHAGEN</text>
+
+  <text x="600" y="430" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="30" fill="#574C3C">Knitted by hand, worn for years.</text>
+  <text x="600" y="475" text-anchor="middle" font-family="'Courier New', monospace" font-size="14" fill="#978A73" letter-spacing="3">SINCE 2013 · 60 HOURS PER SWEATER · VESTERBROGADE 58</text>
+</svg>
